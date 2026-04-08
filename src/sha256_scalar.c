@@ -4,6 +4,19 @@
 #include <string.h>
 #include <stdint.h>
 
+#ifndef a
+    #define a 0
+    #define b 1
+    #define c 2
+    #define d 3
+    #define e 4
+    #define f 5
+    #define g 6
+    #define h 7
+#endif
+
+// ... poi continua con gli array H e K ...
+
 /*
     ===============================
      1) SHA CONSTANTS & DEFINITIONS
