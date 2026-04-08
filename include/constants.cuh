@@ -7,13 +7,15 @@
 #define WARP_SIZE 32
 
 // Indices for the SHA-256 registers
-#define a 0
-#define b 1
-#define c 2
-#define d 3
-#define e 4
-#define f 5
-#define g 6
-#define h 7
+#ifdef __CUDACC__
+    #define a 0
+    #define b 1
+    #define c 2
+    #define d 3
+    #define e 4
+    #define f 5
+    #define g 6
+    #define h 7
+#endif
 
 #endif // CONSTANTS_CUH
