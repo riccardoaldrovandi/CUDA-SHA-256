@@ -47,6 +47,7 @@ CUDA-SHA256-Cracker/
 ├── Makefile                      # Automated build system
 └── README.md
 └── most_used_passwords.txt       # Example for quick benchmarking
+```
 
 ## 📊 The Optimization Journey
 
